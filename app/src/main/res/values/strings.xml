@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">XOS Liquid Glass</string>
+    <string name="xposed_description">Liquid Glass Control Center and notification shade for XOS 16</string>
+</resources>

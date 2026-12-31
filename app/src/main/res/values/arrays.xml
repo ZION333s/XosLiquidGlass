@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="xposedscope">
+        <item>com.android.systemui</item>
+        <item>com.transsion.systemui.plugins</item>
+    </string-array>
+</resources>
